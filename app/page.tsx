@@ -5,7 +5,6 @@ import WindowGrid from '@/components/WindowGrid';
 import AnimationPlayer from '@/components/AnimationPlayer';
 import ImageToLED from '@/components/ImageToLED';
 import VideoToAnimation from '@/components/VideoToAnimation';
-import PerformanceMonitor from '@/components/PerformanceMonitor';
 import { testPattern, rainbow, checkerboard, horizontalGradient, allOff } from '@/utils/testPatterns';
 import { 
   waveAnimation, 
@@ -35,9 +34,6 @@ export default function Home() {
   const [mode, setMode] = useState<DisplayMode>('static');
   const [currentPattern, setCurrentPattern] = useState(testPattern());
   const [currentAnimation, setCurrentAnimation] = useState<Animation | null>(null);
-  const [imagePattern, setImagePattern] = useState<LightArray | null>(null);
-  const [videoAnimation, setVideoAnimation] = useState<Animation | null>(null);
-  const [showPerformance, setShowPerformance] = useState(false);
   const [highlightWindow, setHighlightWindow] = useState<number | undefined>(2); // Highlight window 2 by default (like in photo)
 
   // Define available static patterns
@@ -86,9 +82,6 @@ export default function Home() {
 
   return (
     <div className="min-h-screen">
-      {/* Performance monitor */}
-      <PerformanceMonitor show={showPerformance} position="top-right" />
-
       {/* Control panel */}
       <div className="absolute top-4 left-4 z-10 bg-white p-4 rounded-lg shadow-lg max-w-xs">
         <h1 className="text-2xl font-bold mb-4 text-gray-800">LED Building Simulator</h1>
@@ -189,19 +182,6 @@ export default function Home() {
             </div>
           </div>
         )}
-
-        {/* Settings */}
-        <div className="mt-4 pt-4 border-t border-gray-200">
-          <label className="flex items-center gap-2 text-sm">
-            <input
-              type="checkbox"
-              checked={showPerformance}
-              onChange={(e) => setShowPerformance(e.target.checked)}
-              className="rounded"
-            />
-            <span>Show Performance Monitor</span>
-          </label>
-        </div>
       </div>
 
       {/* Display */}
@@ -217,11 +197,11 @@ export default function Home() {
       )}
       
       {mode === 'image' && (
-        <ImageToLED onPatternCreated={setImagePattern} />
+        <ImageToLED />
       )}
       
       {mode === 'video' && (
-        <VideoToAnimation onAnimationCreated={setVideoAnimation} />
+        <VideoToAnimation />
       )}
     </div>
   );
