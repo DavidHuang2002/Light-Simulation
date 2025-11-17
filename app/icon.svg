@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Background -->
+  <rect width="32" height="32" fill="#1a1a1a" rx="4"/>
+  
+  <!-- LED Grid (4x10 simplified to 4x4 for favicon) -->
+  <!-- Row 1 -->
+  <rect x="4" y="4" width="4" height="4" fill="#00d4ff" rx="0.5"/>
+  <rect x="10" y="4" width="4" height="4" fill="#1a1a1a" stroke="#333" stroke-width="0.5" rx="0.5"/>
+  <rect x="16" y="4" width="4" height="4" fill="#1a1a1a" stroke="#333" stroke-width="0.5" rx="0.5"/>
+  <rect x="22" y="4" width="4" height="4" fill="#ff0080" rx="0.5"/>
+  
+  <!-- Row 2 -->
+  <rect x="4" y="10" width="4" height="4" fill="#00ff80" rx="0.5"/>
+  <rect x="10" y="10" width="4" height="4" fill="#ffff00" rx="0.5"/>
+  <rect x="16" y="10" width="4" height="4" fill="#1a1a1a" stroke="#333" stroke-width="0.5" rx="0.5"/>
+  <rect x="22" y="10" width="4" height="4" fill="#1a1a1a" stroke="#333" stroke-width="0.5" rx="0.5"/>
+  
+  <!-- Row 3 -->
+  <rect x="4" y="16" width="4" height="4" fill="#1a1a1a" stroke="#333" stroke-width="0.5" rx="0.5"/>
+  <rect x="10" y="16" width="4" height="4" fill="#1a1a1a" stroke="#333" stroke-width="0.5" rx="0.5"/>
+  <rect x="16" y="16" width="4" height="4" fill="#ff6600" rx="0.5"/>
+  <rect x="22" y="16" width="4" height="4" fill="#00d4ff" rx="0.5"/>
+  
+  <!-- Row 4 -->
+  <rect x="4" y="22" width="4" height="4" fill="#a000ff" rx="0.5"/>
+  <rect x="10" y="22" width="4" height="4" fill="#1a1a1a" stroke="#333" stroke-width="0.5" rx="0.5"/>
+  <rect x="16" y="22" width="4" height="4" fill="#00ff80" rx="0.5"/>
+  <rect x="22" y="22" width="4" height="4" fill="#ff0080" rx="0.5"/>
+  
+  <!-- Add subtle glow to lit LEDs -->
+  <defs>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Apply glow -->
+  <g filter="url(#glow)">
+    <rect x="4" y="4" width="4" height="4" fill="#00d4ff" opacity="0.6" rx="0.5"/>
+    <rect x="22" y="4" width="4" height="4" fill="#ff0080" opacity="0.6" rx="0.5"/>
+    <rect x="4" y="10" width="4" height="4" fill="#00ff80" opacity="0.6" rx="0.5"/>
+    <rect x="10" y="10" width="4" height="4" fill="#ffff00" opacity="0.6" rx="0.5"/>
+    <rect x="16" y="16" width="4" height="4" fill="#ff6600" opacity="0.6" rx="0.5"/>
+    <rect x="22" y="16" width="4" height="4" fill="#00d4ff" opacity="0.6" rx="0.5"/>
+    <rect x="4" y="22" width="4" height="4" fill="#a000ff" opacity="0.6" rx="0.5"/>
+    <rect x="16" y="22" width="4" height="4" fill="#00ff80" opacity="0.6" rx="0.5"/>
+    <rect x="22" y="22" width="4" height="4" fill="#ff0080" opacity="0.6" rx="0.5"/>
+  </g>
+</svg>

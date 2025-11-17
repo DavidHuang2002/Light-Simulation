@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <!-- Background with gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a0a0a;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="180" height="180" fill="url(#bgGradient)" rx="20"/>
+  
+  <!-- LED Grid (4x10 simplified to 4x8 for better spacing) -->
+  <g transform="translate(20, 40)">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="15" height="15" fill="#00d4ff" rx="2" filter="url(#glow)"/>
+    <rect x="20" y="0" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="40" y="0" width="15" height="15" fill="#ff0080" rx="2" filter="url(#glow)"/>
+    <rect x="60" y="0" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="80" y="0" width="15" height="15" fill="#00ff80" rx="2" filter="url(#glow)"/>
+    <rect x="100" y="0" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="120" y="0" width="15" height="15" fill="#ffff00" rx="2" filter="url(#glow)"/>
+    
+    <!-- Row 2 -->
+    <rect x="0" y="25" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="20" y="25" width="15" height="15" fill="#a000ff" rx="2" filter="url(#glow)"/>
+    <rect x="40" y="25" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="60" y="25" width="15" height="15" fill="#00d4ff" rx="2" filter="url(#glow)"/>
+    <rect x="80" y="25" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="100" y="25" width="15" height="15" fill="#ff6600" rx="2" filter="url(#glow)"/>
+    <rect x="120" y="25" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    
+    <!-- Row 3 -->
+    <rect x="0" y="50" width="15" height="15" fill="#ff0080" rx="2" filter="url(#glow)"/>
+    <rect x="20" y="50" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="40" y="50" width="15" height="15" fill="#00ff80" rx="2" filter="url(#glow)"/>
+    <rect x="60" y="50" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="80" y="50" width="15" height="15" fill="#ffff00" rx="2" filter="url(#glow)"/>
+    <rect x="100" y="50" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="120" y="50" width="15" height="15" fill="#00d4ff" rx="2" filter="url(#glow)"/>
+    
+    <!-- Row 4 -->
+    <rect x="0" y="75" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="20" y="75" width="15" height="15" fill="#ff6600" rx="2" filter="url(#glow)"/>
+    <rect x="40" y="75" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="60" y="75" width="15" height="15" fill="#a000ff" rx="2" filter="url(#glow)"/>
+    <rect x="80" y="75" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+    <rect x="100" y="75" width="15" height="15" fill="#00ff80" rx="2" filter="url(#glow)"/>
+    <rect x="120" y="75" width="15" height="15" fill="#2a2a2a" stroke="#444" stroke-width="1" rx="2"/>
+  </g>
+</svg>
